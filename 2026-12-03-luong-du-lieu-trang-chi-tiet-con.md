@@ -49,7 +49,7 @@ flowchart LR
 
   VIEWS --> ACT
   VIEWS --> PRG
-  REPORTS -->|guardianSub (useSession)| T1
+  REPORTS --> T1
   REPORTS --> T2
   REPORTS --> T3
   REPORTS --> A1
